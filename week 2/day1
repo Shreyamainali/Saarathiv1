@@ -1,0 +1,6 @@
+prices=[80,150,220,95,400]
+with_vat= []
+for p in prices:
+ if p> 100:
+  with_vat.append(round(p*1.13,2))
+print (with_vat)
